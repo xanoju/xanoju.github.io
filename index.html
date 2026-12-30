@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Carlos Filipe Maschio — Especialista em IA Generativa, Artista 3D e Desenvolvedor Indie (Godot 4.6 .NET/C#)." />
+  <meta name="theme-color" content="#0a0d12" />
+  <title>Carlos Filipe Maschio — IA Generativa, 3D &amp; Godot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Carlos Filipe Maschio Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>CFM<span class="brand-sep"> // </span>PORTFOLIO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#projects" data-i18n="navProjects">Projetos</a>
+        <a href="#ecosystem" data-i18n="navEcosystem">Ecossistema</a>
+        <a href="#stack" data-i18n="navStack">Stack</a>
+        <a href="#contact" data-i18n="navContact">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="langToggle" class="lang-toggle" type="button" aria-pressed="false" title="Alternar idioma / Switch language">
+          <span class="lang-opt active" data-lang-label="pt">PT-BR</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-opt" data-lang-label="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">PORTFÓLIO TÉCNICO · IA · 3D · GAME DEV</p>
+          <h1>Carlos Filipe Maschio</h1>
+          <p class="hero-role" data-i18n="heroRole">
+            Especialista em IA Generativa, Artista 3D &amp; Desenvolvedor Indie
+          </p>
+          <p class="hero-summary" data-i18n="heroSummary">
+            Construo pipelines reprodutíveis de IA local (ComfyUI &amp; llama.cpp), miniaturas e modelos 3D prontos para impressão/pintura e ferramentas internas em Godot 4.6 (.NET/C#) que alimentam um jogo tático 2D completo.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" data-i18n="ctaContact">Entrar em Contato</a>
+            <a id="heroGithub" href="https://github.com/xanoju" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub
+            </a>
+            <a id="heroCv" href="assets/docs/Carlos_Filipe_Maschio_CV_PT.pdf" download class="btn btn-ghost" data-i18n="ctaCv">
+              Baixar Currículo (PDF)
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Destaques numéricos">
+            <div class="metric">
+              <span class="metric-value">5+1</span>
+              <span class="metric-label" data-i18n="metricTools">Ferramentas → Jogo</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">467</span>
+              <span class="metric-label" data-i18n="metricVfx">PixelFX + Shaders</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">100%</span>
+              <span class="metric-label" data-i18n="metricLocal">Pipeline IA Local</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-spotlight" aria-label="Preview em destaque">
+          <div class="spotlight-frame">
+            <img
+              src="assets/images/threadbound/game-01-clash-chuva.webp"
+              alt="Threadbound: Expedição Zero — Clash sob chuva"
+              loading="eager"
+              decoding="async"
+            />
+            <div class="spotlight-overlay">
+              <span class="spotlight-tag">THREADBOUND · GODOT 4.6 .NET</span>
+              <button id="spotlightOpenBtn" class="spotlight-btn" type="button" data-i18n="spotlightOpen">
+                Ver galeria
+              </button>
+            </div>
+          </div>
+          <div class="spotlight-strip">
+            <button type="button" class="mini-chip" data-jump-project="threadbound-bone-rig-studio">Rig 2D</button>
+            <button type="button" class="mini-chip" data-jump-project="threadbound-skill-character-studio">Skills</button>
+            <button type="button" class="mini-chip" data-jump-project="threadbound-map-parallax-studio">Mapas</button>
+            <button type="button" class="mini-chip" data-jump-project="threadbound-vfx-shader-studio">VFX</button>
+            <button type="button" class="mini-chip" data-jump-project="threadbound-combat-director">Director</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projetos em Destaque -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow" data-i18n="projectsEyebrow">TRABALHOS &amp; FERRAMENTAS</p>
+            <h2 data-i18n="projectsTitle">Projetos em Destaque</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filtrar projetos por categoria">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="filterAll">Todos</span> <span class="count" data-count="all">0</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="games" role="tab" aria-selected="false">
+              <span data-i18n="filterGames">Games</span> <span class="count" data-count="games">0</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="ia" role="tab" aria-selected="false">
+              <span data-i18n="filterIa">IA</span> <span class="count" data-count="ia">0</span>
+            </button>
+            <button class="filter-btn" type="button" data-filter="3d" role="tab" aria-selected="false">
+              <span data-i18n="filter3d">3D</span> <span class="count" data-count="3d">0</span>
+            </button>
+          </div>
+        </div>
+
+        <p id="dataError" class="data-error" hidden></p>
+        <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Ecossistema Modular Threadbound -->
+    <section id="ecosystem" class="section section-alt">
+      <div class="container">
+        <div class="section-head column">
+          <p class="section-eyebrow" data-i18n="ecoEyebrow">ARQUITETURA MODULAR</p>
+          <h2 data-i18n="ecoTitle">Das Ferramentas Independentes ao Jogo Final</h2>
+          <p class="section-desc" data-i18n="ecoDesc">
+            No GitHub, cada ferramenta é apresentada como um módulo separado — com foco claro em engenharia, UI e resultado visual — mas todas convergem no mesmo produto jogável: Threadbound: Expedição Zero.
+          </p>
+        </div>
+
+        <div class="ecosystem-layout">
+          <div id="ecosystemTools" class="ecosystem-tools"></div>
+          <div class="ecosystem-arrow" aria-hidden="true">→</div>
+          <div id="ecosystemGame" class="ecosystem-game"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack & Ferramentas -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head column">
+          <p class="section-eyebrow" data-i18n="stackEyebrow">STACK TÉCNICA</p>
+          <h2 data-i18n="stackTitle">Competências &amp; Ferramentas</h2>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <h3 data-i18n="stackIaTitle">IA Generativa &amp; Automação</h3>
+            <div class="tag-list">
+              <span>ComfyUI</span>
+              <span>llama.cpp</span>
+              <span>GGUF / VRAM Tuning</span>
+              <span>SAM 3.1</span>
+              <span>ControlNet &amp; Inpaint</span>
+              <span>PowerShell</span>
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <h3 data-i18n="stack3dTitle">Modelagem &amp; Impressão 3D</h3>
+            <div class="tag-list">
+              <span>Blender</span>
+              <span>Sculta / CAD</span>
+              <span>Resina (SLA/MSLA)</span>
+              <span>Impressão FDM</span>
+              <span>Suportes &amp; Fatiamento</span>
+              <span>Pintura de Miniaturas</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <h3 data-i18n="stackDevTitle">Game Dev &amp; Engenharia</h3>
+            <div class="tag-list">
+              <span>Godot 4.6 (.NET)</span>
+              <span>C# / .NET 8</span>
+              <span>GLSL / Canvas Shaders</span>
+              <span>2D Rigging &amp; IK</span>
+              <span>PixelFX</span>
+              <span>Git &amp; Testes Automatizados</span>
+            </div>
+          </article>
+
+          <article class="stack-card">
+            <h3 data-i18n="stackBiTitle">Gestão, Dados &amp; BI</h3>
+            <div class="tag-list">
+              <span>Excel Avançado</span>
+              <span>Power BI</span>
+              <span>Dashboards &amp; KPIs</span>
+              <span>Documentação Técnica</span>
+              <span>Workflows Reprodutíveis</span>
+              <span>Otimização de Processos</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="section-eyebrow" data-i18n="contactEyebrow">VAMOS CONVERSAR</p>
+            <h2 data-i18n="contactTitle">Contato &amp; Links Profissionais</h2>
+            <p class="section-desc" data-i18n="contactDesc">
+              Disponível para projetos em IA generativa aplicada, pipelines 2D/3D, desenvolvimento de ferramentas e jogos em Godot/C#.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-row">
+              <a id="contactEmailLink" href="mailto:carlosmaschio48@gmail.com" class="contact-item">
+                <span class="contact-label">E-mail</span>
+                <span class="contact-val">carlosmaschio48@gmail.com</span>
+              </a>
+              <button id="copyEmailBtn" type="button" class="btn-copy" data-i18n="copyBtn">Copiar</button>
+            </div>
+
+            <a id="contactWhatsappLink" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">WhatsApp</span>
+              <span id="contactWhatsappVal" class="contact-val">+55 (00) 00000-0000</span>
+            </a>
+
+            <a id="contactGithubLink" href="https://github.com/xanoju" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-val">github.com/xanoju</span>
+            </a>
+
+            <a id="contactLinkedinLink" href="https://www.linkedin.com/in/SEU-PERFIL" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-val" data-i18n="linkedinHint">linkedin.com/in/SEU-PERFIL</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footerYear">2026</span> Carlos Filipe Maschio</span>
+      <span class="footer-note" data-i18n="footerNote">HTML5 · CSS3 · JS puro · Hospedado no GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox / Comparador Antes & Depois -->
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span id="modalBadge" class="modal-badge"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Fechar modal">×</button>
+      </div>
+
+      <div id="modalMediaWrap" class="modal-media-wrap">
+        <button id="modalPrevBtn" class="nav-arrow prev" type="button" aria-label="Imagem anterior">‹</button>
+        <img id="modalImage" class="modal-image" src="" alt="" />
+        <button id="modalNextBtn" class="nav-arrow next" type="button" aria-label="Próxima imagem">›</button>
+
+        <div id="compareContainer" class="compare-container" hidden>
+          <img id="compareAfter" class="compare-img" src="" alt="" />
+          <div id="compareBeforeClip" class="compare-before-clip">
+            <img id="compareBefore" class="compare-img" src="" alt="" />
+          </div>
+          <div id="compareHandle" class="compare-handle" aria-hidden="true"><span>⇄</span></div>
+          <span id="compareLabelBefore" class="compare-badge before"></span>
+          <span id="compareLabelAfter" class="compare-badge after"></span>
+          <input id="compareSlider" class="compare-range" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois" />
+        </div>
+      </div>
+
+      <p id="modalCaption" class="modal-caption"></p>
+
+      <div id="modalThumbs" class="modal-thumbs"></div>
+
+      <div class="modal-body">
+        <p id="modalDescription"></p>
+        <ul id="modalHighlights" class="modal-highlights"></ul>
+        <div class="modal-footer">
+          <div id="modalTags" class="tag-list compact"></div>
+          <a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="viewRepo">
+            Ver no GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

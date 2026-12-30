@@ -1,0 +1,490 @@
+{
+  "profile": {
+    "name": "Carlos Filipe Maschio",
+    "handle": "xanoju",
+    "github": "https://github.com/xanoju",
+    "email": "carlosmaschio48@gmail.com",
+    "whatsapp": "https://wa.me/5500000000000",
+    "whatsappDisplay": "+55 (00) 00000-0000",
+    "linkedin": "https://www.linkedin.com/in/SEU-PERFIL",
+    "cvPt": "assets/docs/Carlos_Filipe_Maschio_CV_PT.pdf",
+    "cvEn": "assets/docs/Carlos_Filipe_Maschio_CV_EN.pdf"
+  },
+  "projects": [
+    {
+      "id": "threadbound-game",
+      "category": "games",
+      "featured": true,
+      "ecosystemRole": "game",
+      "ecosystemOrder": 6,
+      "repoUrl": "https://github.com/xanoju/ProjetoLimb",
+      "cover": "assets/images/threadbound/game-01-clash-chuva.webp",
+      "pt": {
+        "badge": "JOGO PRINCIPAL · GODOT 4.6",
+        "title": "Threadbound: Expedição Zero",
+        "subtitle": "Combate tático 2D com clashes por moedas, iluminação dinâmica e pipeline próprio",
+        "description": "Protótipo tático 2D em Godot 4.6 .NET/C# com núcleo determinístico em C# puro separado da camada visual. Reúne em um único jogo as cinco ferramentas internas desenvolvidas ao longo da produção: rig híbrido, editor de skills e moedas, estúdio de mapas 2.5D com clima dinâmico, biblioteca procedural de VFX/shaders e diretor de combate.",
+        "highlights": [
+          "Core determinístico isolado (RNG, dano, HP/SP e regras de Clash sem acoplamento à engine)",
+          "Clashes cinematográficos com câmera dinâmica, hitstop, pós-processamento e reações de passiva",
+          "Arenas com dia/tarde/noite, chuva, piso molhado reflexivo e alagamento calibrado",
+          "Suíte de testes automatizados validando regras e apresentação visual"
+        ],
+        "tags": ["Godot 4.6", "C# / .NET 8", "Combat Systems", "Shaders", "Tooling"]
+      },
+      "en": {
+        "badge": "FLAGSHIP GAME · GODOT 4.6",
+        "title": "Threadbound: Expedition Zero",
+        "subtitle": "2D tactical coin-clash combat with dynamic lighting and custom production pipeline",
+        "description": "A 2D tactical combat game built in Godot 4.6 .NET/C# with a pure deterministic C# core decoupled from rendering. It brings together five custom internal tools built during production: hybrid bone rigging, skill & coin editor, 2.5D weather map studio, procedural VFX/shader studio, and combat choreography director.",
+        "highlights": [
+          "Decoupled deterministic Core (RNG, damage, HP/SP, and clash rules independent from Godot)",
+          "Cinematic clashes with dynamic two-target camera, hitstop, grading, and passive pause reactions",
+          "Arenas supporting day/sunset/night lighting, rain, wet reflections, and calibrated flooding",
+          "Automated test suite validating gameplay invariants and visual presentation"
+        ],
+        "tags": ["Godot 4.6", "C# / .NET 8", "Combat Systems", "Shaders", "Tooling"]
+      },
+      "images": [
+        {
+          "src": "assets/images/threadbound/game-01-clash-chuva.webp",
+          "captionPt": "Clash em tempo real no Pátio Ferroviário sob chuva com pinceladas de impacto e câmera dinâmica",
+          "captionEn": "Real-time clash in the Rail Yard under rain with impact brushstrokes and dynamic camera"
+        },
+        {
+          "src": "assets/images/threadbound/game-02-planejamento-hud.webp",
+          "captionPt": "Fase de planejamento com HUD industrial IAPunk, cartas, moedas e leitura clara da arena",
+          "captionEn": "Planning phase featuring industrial IAPunk HUD, skill cards, coins, and clear arena framing"
+        },
+        {
+          "src": "assets/images/threadbound/game-03-porto-rubro-clash.webp",
+          "captionPt": "Arena Porto Rubro com iluminação noturna vermelha, piso reflexivo e colisão de moedas",
+          "captionEn": "Crimson Port arena with red night lighting, reflective wet floor, and coin clash impact"
+        },
+        {
+          "src": "assets/images/threadbound/game-04-fase-dano.webp",
+          "captionPt": "Fase de dano com hitflash calibrado, partículas direcionais e retorno fluido ao idle",
+          "captionEn": "Damage resolution phase with calibrated hitflash, directional bursts, and smooth recovery"
+        }
+      ]
+    },
+    {
+      "id": "threadbound-bone-rig-studio",
+      "category": "games",
+      "featured": true,
+      "ecosystemRole": "tool",
+      "ecosystemOrder": 1,
+      "repoUrl": "https://github.com/xanoju/threadbound-bone-rig-studio",
+      "cover": "assets/images/threadbound/rig-01-partes-manequim.webp",
+      "pt": {
+        "badge": "FERRAMENTA 01 · RIG 2D",
+        "title": "BoneRig Studio — Rig Híbrido 2D",
+        "subtitle": "Bancada de recorte com manequim guia, malha deformável, IK analítico e integração SAM 3.1",
+        "description": "Editor interno de rigging 2D em Godot/C# organizado em 5 abas: Partes & Recorte, Esqueleto & Juntas, Malha & Dobra, IK & Squash e Animar. Permite sobrepor partes sem fundo em um manequim guia, deformar membros via Polygon2D com pesos suaves e replicar golpes de combate diretamente pelo esqueleto.",
+        "highlights": [
+          "5 abas dedicadas cobrindo da limpeza de sprites à animação com timeline e onion skin",
+          "Borracha circular, corte retangular/laço livre e separação em nova peça com desfazer/refazer",
+          "Malha deformável híbrida (subdivisão extra nas articulações) + IK 2-bones com Squash & Stretch",
+          "Pipeline assistido por SAM 3.1 para separar partes anatômicas em múltiplos ângulos"
+        ],
+        "tags": ["Godot 4.6", "C#", "2D Rigging", "Polygon2D", "IK", "SAM 3.1"]
+      },
+      "en": {
+        "badge": "TOOL 01 · 2D RIGGING",
+        "title": "BoneRig Studio — Hybrid 2D Rig",
+        "subtitle": "Transparent cutout workbench, deformable mesh, analytic IK, and SAM 3.1 assisted pipeline",
+        "description": "An in-engine 2D rigging editor built in Godot/C# organized into 5 workflow tabs: Parts & Cutout, Skeleton & Joints, Mesh & Bend, IK & Squash, and Animate. Supports transparent part layering over a guide mannequin, smooth Polygon2D skinning, and full combat skill replication via bone animation.",
+        "highlights": [
+          "5 focused tabs covering sprite cleanup, joint setup, skinning, IK, and keyframe animation",
+          "Circular eraser, box/lasso cut, and split-to-new-part editing with pixel undo/redo",
+          "Hybrid deformable mesh with extra joint rows plus analytic 2-bone IK and volume-preserving squash",
+          "SAM 3.1 assisted segmentation pipeline for clean multi-angle character part extraction"
+        ],
+        "tags": ["Godot 4.6", "C#", "2D Rigging", "Polygon2D", "IK", "SAM 3.1"]
+      },
+      "images": [
+        {
+          "src": "assets/images/threadbound/rig-01-partes-manequim.webp",
+          "captionPt": "Aba 1 (Partes & Recorte): bancada transparente com manequim guia, borracha e laço livre",
+          "captionEn": "Tab 1 (Parts & Cutout): transparent workbench with guide mannequin, eraser, and lasso"
+        },
+        {
+          "src": "assets/images/threadbound/rig-02-malha-dobra.webp",
+          "captionPt": "Aba 3 (Malha & Dobra): vértices e pesos suaves nas articulações com preset híbrido",
+          "captionEn": "Tab 3 (Mesh & Bend): vertices and smooth joint weights using the hybrid preset"
+        },
+        {
+          "src": "assets/images/threadbound/rig-03-ik-squash.webp",
+          "captionPt": "Aba 4 (IK & Squash): cinemática inversa de 2 ossos e controle de squash & stretch",
+          "captionEn": "Tab 4 (IK & Squash): 2-bone inverse kinematics and squash & stretch controls"
+        },
+        {
+          "src": "assets/images/threadbound/rig-04-comparacao-jab-direto.webp",
+          "captionPt": "Replicação da skill real 'Jab, Direto' comparada aos frames originais da personagem",
+          "captionEn": "Replication of the real 'Jab, Direto' skill compared against original sprite frames"
+        },
+        {
+          "src": "assets/images/threadbound/rig-05-strip-combo.webp",
+          "captionPt": "Sequência contínua do combo de 2 moedas animada inteiramente pelo rig 2D",
+          "captionEn": "Continuous 2-coin combo strip animated directly via the hybrid 2D rig"
+        }
+      ]
+    },
+    {
+      "id": "threadbound-skill-character-studio",
+      "category": "games",
+      "featured": true,
+      "ecosystemRole": "tool",
+      "ecosystemOrder": 2,
+      "repoUrl": "https://github.com/xanoju/threadbound-skill-character-studio",
+      "cover": "assets/images/threadbound/skills-01-editor-moedas.webp",
+      "pt": {
+        "badge": "FERRAMENTA 02 · SKILLS & DADOS",
+        "title": "Character & Skill Studio",
+        "subtitle": "Construtor visual de fichas JSON, skills multi-moeda, eventos de frame e timing",
+        "description": "Ferramenta interna para cadastrar e balancear personagens sem tocar em código: fichas JSON, deck, passivas, regras de moedas (Cara/Coroa/Vitória/Derrota), alinhamento de escala/offset com manequim de referência e linha do tempo de eventos de impacto, áudio e VFX por frame.",
+        "highlights": [
+          "Automações para criar, duplicar e validar fichas JSON preservando o Core determinístico",
+          "Editor de moedas com estados separados (Cara, Coroa, Vitória e Derrota)",
+          "Modal de frames e timing com marcadores visuais de impacto, som e disparo de VFX",
+          "Alinhamento preciso de sprites e pivôs com manequim de duelo em escala real"
+        ],
+        "tags": ["Godot 4.6", "C#", "JSON Tooling", "Data-Driven", "Game Design"]
+      },
+      "en": {
+        "badge": "TOOL 02 · SKILLS & DATA",
+        "title": "Character & Skill Studio",
+        "subtitle": "Visual builder for JSON character sheets, multi-coin skills, frame events, and timing",
+        "description": "An internal authoring tool to build and tune characters without editing code: JSON sheets, decks, passives, coin states (Heads/Tails/Win/Lose), sprite scale/offset alignment against a reference mannequin, and per-frame event timelines for impact, SFX, and VFX triggers.",
+        "highlights": [
+          "Create, duplicate, and validate data-driven JSON sheets while keeping the deterministic Core untouched",
+          "Dedicated multi-coin skill editor with Heads, Tails, Win, and Lose animation states",
+          "Frame timing modal with timeline markers for hit frames, audio cues, and VFX spawns",
+          "Pixel-accurate pivot and scale alignment using an in-scale combat mannequin"
+        ],
+        "tags": ["Godot 4.6", "C#", "JSON Tooling", "Data-Driven", "Game Design"]
+      },
+      "images": [
+        {
+          "src": "assets/images/threadbound/skills-01-editor-moedas.webp",
+          "captionPt": "Construtor visual de skills e moedas com preview imediato de cada estado",
+          "captionEn": "Visual skill & coin builder with instant preview of each coin state"
+        },
+        {
+          "src": "assets/images/threadbound/skills-02-eventos-moeda.webp",
+          "captionPt": "Modal de eventos por frame sincronizando impacto, áudio e VFX na moeda",
+          "captionEn": "Per-frame event modal synchronizing impact hits, audio, and VFX cues"
+        },
+        {
+          "src": "assets/images/threadbound/skills-03-alinhamento-frames.webp",
+          "captionPt": "Ajuste fino de escala, posição e âncora de chão usando manequim de referência",
+          "captionEn": "Fine-tuned scale, position, and floor anchor alignment using a reference mannequin"
+        }
+      ]
+    },
+    {
+      "id": "threadbound-map-parallax-studio",
+      "category": "games",
+      "featured": true,
+      "ecosystemRole": "tool",
+      "ecosystemOrder": 3,
+      "repoUrl": "https://github.com/xanoju/threadbound-map-parallax-studio",
+      "cover": "assets/images/threadbound/maps-01-editor-clima-piso.webp",
+      "pt": {
+        "badge": "FERRAMENTA 03 · MAPAS 2.5D",
+        "title": "Map Parallax & Weather Studio",
+        "subtitle": "Editor de arenas em camadas com iluminação por período, chuva e piso molhado calibrado",
+        "description": "Estúdio de montagem de cenários 2.5D com controle de profundidade parallax, kits modulares de arquitetura, períodos de luz (Dia, Tarde, Noite, Eclipse, Tempestade), partículas atmosféricas e shaders de chuva/alagamento com altura ajustada individualmente por mapa.",
+        "highlights": [
+          "Camadas parallax configuráveis (céu, horizonte, plano médio, chão e primeiro plano)",
+          "Presets de iluminação e clima com chuva, névoa, partículas e respingos no dash",
+          "Calibração por arena da altura do piso molhado e linha de contato dos lutadores",
+          "Seletor integrado na tela de duelo permitindo alternar arena, horário e clima ao vivo"
+        ],
+        "tags": ["Godot 4.6", "2.5D Parallax", "Shaders", "Weather FX", "Lighting"]
+      },
+      "en": {
+        "badge": "TOOL 03 · 2.5D ARENAS",
+        "title": "Map Parallax & Weather Studio",
+        "subtitle": "Layered arena editor with time-of-day lighting, rain, and calibrated wet floor reflections",
+        "description": "A 2.5D environment authoring tool featuring parallax depth controls, modular architectural kit pieces, time-of-day lighting presets (Day, Sunset, Night, Eclipse, Storm), atmospheric particles, and rain/flooding shaders calibrated individually per arena.",
+        "highlights": [
+          "Configurable parallax layers (sky, distant horizon, midground, arena floor, and foreground)",
+          "Time-of-day and weather presets with rain, mist, particles, and dash water splashes",
+          "Per-map calibration of flood height and fighter floor-grounding contact lines",
+          "Live arena, time, and weather selector integrated directly into duel setup"
+        ],
+        "tags": ["Godot 4.6", "2.5D Parallax", "Shaders", "Weather FX", "Lighting"]
+      },
+      "images": [
+        {
+          "src": "assets/images/threadbound/maps-01-editor-clima-piso.webp",
+          "captionPt": "Editor Mapas Parallax com camadas à esquerda e clima/piso molhado à direita",
+          "captionEn": "Map Parallax editor with layer controls on the left and weather/wet floor settings on the right"
+        },
+        {
+          "src": "assets/images/threadbound/maps-02-selecao-arenas.webp",
+          "captionPt": "Seletor visual de arenas permitindo escolher período e estado de chuva/alagamento",
+          "captionEn": "Visual arena selector allowing instant time-of-day and rain/flooding selection"
+        },
+        {
+          "src": "assets/images/threadbound/maps-03-rua-alagamento.webp",
+          "captionPt": "Rua Industrial ao entardecer com alagamento calibrado e reflexo dinâmico dos personagens",
+          "captionEn": "Industrial Street at sunset with calibrated flooding and dynamic fighter reflections"
+        },
+        {
+          "src": "assets/images/threadbound/maps-04-viaduto-chuva.webp",
+          "captionPt": "Viaduto Skyline à noite com chuva inclinada e iluminação urbana contrastada",
+          "captionEn": "Skyline Viaduct at night with slanted rain and high-contrast urban lighting"
+        }
+      ]
+    },
+    {
+      "id": "threadbound-vfx-shader-studio",
+      "category": "games",
+      "featured": true,
+      "ecosystemRole": "tool",
+      "ecosystemOrder": 4,
+      "repoUrl": "https://github.com/xanoju/threadbound-vfx-shader-studio",
+      "cover": "assets/images/threadbound/vfx-01-shaders-biblioteca.webp",
+      "pt": {
+        "badge": "FERRAMENTA 04 · VFX & SHADERS",
+        "title": "VFX & Shader Studio",
+        "subtitle": "Biblioteca unificada com 264 efeitos PixelFX, 203 shaders procedurais e exportação SpriteFrames",
+        "description": "Laboratório visual de efeitos em tempo real que combina efeitos procedurais PixelFX, biblioteca própria de shaders GLSL/Godot (auras, cortes, explosões, vento de batalha e pinceladas ink) e exportador direto de sequências PNG/SpriteFrames para personagens e duelos.",
+        "highlights": [
+          "264 presets PixelFX + 203 shaders categorizados com busca e pré-visualização sobre o personagem",
+          "Edição ao vivo de cor principal/secundária, emissão, núcleo branco e velocidade",
+          "Abas dedicadas para Battle FX (Vento Direcional), Aura Espiral e Pinceladas de Impacto",
+          "Exportação fatiada em SpriteFrames/PNG pronta para vincular a qualquer habilidade"
+        ],
+        "tags": ["Godot Shaders", "GLSL", "PixelFX", "Procedural VFX", "SpriteFrames"]
+      },
+      "en": {
+        "badge": "TOOL 04 · VFX & SHADERS",
+        "title": "VFX & Shader Studio",
+        "subtitle": "Unified lab with 264 PixelFX presets, 203 procedural shaders, and SpriteFrames export",
+        "description": "A real-time visual effects workbench combining procedural PixelFX generators, a custom library of Godot/GLSL shaders (auras, slashes, bursts, directional battle wind, and ink brushstrokes), and one-click PNG/SpriteFrames export for characters and combat clashes.",
+        "highlights": [
+          "264 PixelFX presets + 203 searchable shaders previewed directly over a reference fighter",
+          "Live parameter tuning for primary/secondary colors, emission, core glow, and playback speed",
+          "Dedicated tabs for Battle Wind FX, Spiral Auras, and Directional Ink Brushstrokes",
+          "Frame-sliced PNG/SpriteFrames export ready to bind directly to character skills"
+        ],
+        "tags": ["Godot Shaders", "GLSL", "PixelFX", "Procedural VFX", "SpriteFrames"]
+      },
+      "images": [
+        {
+          "src": "assets/images/threadbound/vfx-01-shaders-biblioteca.webp",
+          "captionPt": "Biblioteca de 203 shaders com parâmetros editáveis ao vivo sobre o personagem",
+          "captionEn": "203-shader library with live editable parameters previewed over the character"
+        },
+        {
+          "src": "assets/images/threadbound/vfx-02-melee-preview.webp",
+          "captionPt": "Preview procedural melee com controle de linha do tempo e contraste de fundo",
+          "captionEn": "Procedural melee preview with timeline scrubbing and background contrast toggle"
+        },
+        {
+          "src": "assets/images/threadbound/vfx-03-pinceladas-ink.webp",
+          "captionPt": "Pinceladas ink e impactos direcionais extraídos e configuráveis no próprio estúdio",
+          "captionEn": "Directional ink brushstrokes and impact slashes isolated inside the studio"
+        }
+      ]
+    },
+    {
+      "id": "threadbound-combat-director",
+      "category": "games",
+      "featured": true,
+      "ecosystemRole": "tool",
+      "ecosystemOrder": 5,
+      "repoUrl": "https://github.com/xanoju/threadbound-combat-director",
+      "cover": "assets/images/threadbound/director-01-coreografia-clash.webp",
+      "pt": {
+        "badge": "FERRAMENTA 05 · DIREÇÃO DE COMBATE",
+        "title": "Combat Director & HUD Kit",
+        "subtitle": "Coreografia frame a frame de clashes, câmera, mosaico cinematográfico e presets salvos",
+        "description": "Gerenciador ao vivo de coreografia de batalha em Godot/C#: controla posicionamento e escala inicial na arena, marcos de encontro (-5 a +5), transições de mosaico, barras cinematográficas, hitstop, flash, ondas de impacto e edição inline de sprites durante a cena.",
+        "highlights": [
+          "Timeline visual sincronizando preparação, dash, colisão de moedas, defesa e retorno",
+          "Controles unificados de Mapa/Clima, HUD/Mosaico, Sombras, Rastro Fantasma e Pinceladas",
+          "Marcos métricos de encontro na arena garantindo alinhamento em 1366×768 até 4K",
+          "Presets versionados com undo/redo e botão 'Testar duelo' sem recompilar"
+        ],
+        "tags": ["Godot 4.6", "C#", "Combat Choreography", "Camera Systems", "HUD"]
+      },
+      "en": {
+        "badge": "TOOL 05 · COMBAT DIRECTOR",
+        "title": "Combat Director & HUD Kit",
+        "subtitle": "Frame-by-frame clash choreography, camera, cinematic mosaic HUD, and live presets",
+        "description": "A live battle choreography editor in Godot/C#: controls initial arena positioning and scale, clash spacing markers (-5 to +5), mosaic transitions, cinematic bars, hitstop, impact flash, shockwaves, and inline sprite tweaking without restarting the game.",
+        "highlights": [
+          "Visual timeline synchronizing wind-up, dash, coin clash, defense recoil, and return",
+          "Unified controls for Map/Weather, HUD/Mosaic, Shadows, Afterimages, and Ink Brushstrokes",
+          "Calibrated arena markers preserving clean framing from 1366×768 up to 4K",
+          "Versioned presets with undo/redo and instant 'Test Duel' launch"
+        ],
+        "tags": ["Godot 4.6", "C#", "Combat Choreography", "Camera Systems", "HUD"]
+      },
+      "images": [
+        {
+          "src": "assets/images/threadbound/director-01-coreografia-clash.webp",
+          "captionPt": "Prévia ao vivo do clash com controles de mapa, posicionamento e efeitos globais",
+          "captionEn": "Live clash preview with map, positioning, and global VFX controls"
+        },
+        {
+          "src": "assets/images/threadbound/director-02-hud-mosaico.webp",
+          "captionPt": "Aba HUD & Mosaico controlando barras cinematográficas, blur e feixes de velocidade",
+          "captionEn": "HUD & Mosaic tab tuning cinematic bars, blur, and speed-line overlays"
+        },
+        {
+          "src": "assets/images/threadbound/director-03-marcos-arena.webp",
+          "captionPt": "Marcos de encontro (-5 a +5) e visualização limpa das fases de combate",
+          "captionEn": "Meeting-point markers (-5 to +5) and clean visualization of combat phases"
+        }
+      ]
+    },
+    {
+      "id": "comfyui-workflows",
+      "category": "ia",
+      "featured": true,
+      "repoUrl": "https://github.com/xanoju",
+      "cover": "assets/images/placeholders/comfyui-after.svg",
+      "compare": {
+        "before": "assets/images/placeholders/comfyui-before.svg",
+        "after": "assets/images/placeholders/comfyui-after.svg",
+        "labelBeforePt": "ANTES · Input Base",
+        "labelAfterPt": "DEPOIS · ComfyUI",
+        "labelBeforeEn": "BEFORE · Base Input",
+        "labelAfterEn": "AFTER · ComfyUI"
+      },
+      "pt": {
+        "badge": "IA GENERATIVA · WORKFLOWS",
+        "title": "Pipelines de Produção em ComfyUI",
+        "subtitle": "Geração controlada, segmentação SAM 3.1, inpainting, upscale e consistência de estilo",
+        "description": "Espaço dedicado aos meus workflows reprodutíveis em ComfyUI voltados a arte conceitual, turnarounds consistentes, recorte automático de partes de personagem e refinamento de texturas para 2D e 3D. Clique em 'Comparar Antes/Depois' para testar o slider interativo.",
+        "highlights": [
+          "Estrutura pronta para comparar visualmente input/sketch vs. render final",
+          "Automação de recorte e preparação de assets com SAM 3.1 e máscaras limpas",
+          "Controle de VRAM para execução local eficiente em RTX 5070 Ti (16 GB)",
+          "Substitua os placeholders em assets/images/placeholders/ pelas suas capturas"
+        ],
+        "tags": ["ComfyUI", "Stable Diffusion", "SAM 3.1", "ControlNet", "Inpainting"]
+      },
+      "en": {
+        "badge": "GENERATIVE AI · WORKFLOWS",
+        "title": "ComfyUI Production Pipelines",
+        "subtitle": "Controlled generation, SAM 3.1 segmentation, inpainting, upscaling, and style consistency",
+        "description": "Showcase space for reproducible ComfyUI workflows targeting concept art, consistent character turnarounds, automated part segmentation, and texture refinement for 2D and 3D production. Click 'Compare Before/After' to test the interactive slider.",
+        "highlights": [
+          "Built-in interactive Before/After slider comparing base input against final output",
+          "Automated masking and sprite-part preparation powered by SAM 3.1",
+          "VRAM-conscious local graphs tuned for RTX 5070 Ti (16 GB)",
+          "Replace placeholders inside assets/images/placeholders/ with your real renders"
+        ],
+        "tags": ["ComfyUI", "Stable Diffusion", "SAM 3.1", "ControlNet", "Inpainting"]
+      },
+      "images": [
+        {
+          "src": "assets/images/placeholders/comfyui-after.svg",
+          "captionPt": "Resultado final ComfyUI (substitua por comfyui-after.webp)",
+          "captionEn": "Final ComfyUI output (replace with comfyui-after.webp)"
+        },
+        {
+          "src": "assets/images/placeholders/comfyui-before.svg",
+          "captionPt": "Input / Base antes do workflow (substitua por comfyui-before.webp)",
+          "captionEn": "Base input before workflow (replace with comfyui-before.webp)"
+        }
+      ]
+    },
+    {
+      "id": "local-llm-automation",
+      "category": "ia",
+      "featured": false,
+      "repoUrl": "https://github.com/xanoju",
+      "cover": "assets/images/placeholders/llm-automation.svg",
+      "pt": {
+        "badge": "IA LOCAL · AUTOMAÇÃO",
+        "title": "Automação de LLMs Locais (llama.cpp)",
+        "subtitle": "Perfis calibrados em PowerShell com pré-checagem de VRAM e operação offline",
+        "description": "Scripts PowerShell para subir, monitorar e calibrar modelos GGUF locais via llama.cpp com segurança térmica e de memória (RTX 5070 Ti 16 GB + 96 GB DDR5 + Ryzen 7 7800X3D), reduzindo desperdício de contexto e mantendo privacidade total nos fluxos de engenharia e criação.",
+        "highlights": [
+          "Pré-checagem obrigatória de VRAM antes de carregar quantizações e contextos longos",
+          "Perfis reproduzíveis para diferentes tarefas (código, revisão técnica e automação)",
+          "Execução 100% local e versionável sem expor chaves ou dados sensíveis",
+          "Substitua o placeholder por um print do terminal ou painel de telemetria"
+        ],
+        "tags": ["llama.cpp", "PowerShell", "GGUF", "Local AI", "VRAM Tuning"]
+      },
+      "en": {
+        "badge": "LOCAL AI · AUTOMATION",
+        "title": "Local LLM Automation (llama.cpp)",
+        "subtitle": "Calibrated PowerShell launch profiles with VRAM pre-checks and offline workflows",
+        "description": "PowerShell automation scripts to launch, monitor, and tune local GGUF models via llama.cpp with strict memory and context guardrails (RTX 5070 Ti 16 GB + 96 GB DDR5 + Ryzen 7 7800X3D), cutting context waste while keeping engineering workflows fully private and offline.",
+        "highlights": [
+          "Mandatory VRAM pre-checks before loading quantized weights and large contexts",
+          "Repeatable launch profiles tuned for coding, review, and daily automation",
+          "100% local execution with zero exposed API keys or sensitive data",
+          "Replace the placeholder with a terminal or telemetry screenshot"
+        ],
+        "tags": ["llama.cpp", "PowerShell", "GGUF", "Local AI", "VRAM Tuning"]
+      },
+      "images": [
+        {
+          "src": "assets/images/placeholders/llm-automation.svg",
+          "captionPt": "Terminal PowerShell executando llama.cpp (substitua por llm-automation.webp)",
+          "captionEn": "PowerShell terminal running llama.cpp (replace with llm-automation.webp)"
+        }
+      ]
+    },
+    {
+      "id": "3d-modeling-miniatures",
+      "category": "3d",
+      "featured": true,
+      "repoUrl": "https://github.com/xanoju",
+      "cover": "assets/images/placeholders/miniature-01.svg",
+      "pt": {
+        "badge": "3D · IMPRESSÃO & PINTURA",
+        "title": "Modelagem 3D & Miniaturas Pintadas",
+        "subtitle": "Escultura, preparação para impressão 3D (resina/FDM), pós-processamento e pintura",
+        "description": "Galeria reservada aos meus modelos 3D, peças mecânicas/personagens e miniaturas impressas e pintadas à mão. Estrutura pronta para exibir fotos finais, renders de malha/wireframe e detalhes de acabamento em alta nitidez.",
+        "highlights": [
+          "Preparação de malha manifold, fatiamento, suportes e tolerâncias para impressão 3D",
+          "Acabamento manual: primer, pintura acrílica, sombreamento e verniz protetor",
+          "Integração com ferramentas generativas e fluxos Blender/CAD",
+          "Substitua os 3 placeholders pelas suas fotos reais em alta resolução"
+        ],
+        "tags": ["Blender", "3D Printing", "Resina / FDM", "Pintura", "Sculpting"]
+      },
+      "en": {
+        "badge": "3D · PRINTING & PAINTING",
+        "title": "3D Modeling & Painted Miniatures",
+        "subtitle": "Sculpting, resin/FDM print preparation, post-processing, and miniature painting",
+        "description": "Dedicated gallery for my 3D models, mechanical/character sculpts, and hand-painted printed miniatures. Structured to showcase final studio photos, wireframe renders, and close-up painting details.",
+        "highlights": [
+          "Manifold mesh prep, slicing, support strategy, and print tolerance tuning",
+          "Manual finishing: priming, acrylic layering, washes, highlights, and clear coats",
+          "Seamless bridge with generative concept art and Blender/CAD pipelines",
+          "Replace the 3 placeholders with your high-resolution photographs"
+        ],
+        "tags": ["Blender", "3D Printing", "Resin / FDM", "Painting", "Sculpting"]
+      },
+      "images": [
+        {
+          "src": "assets/images/placeholders/miniature-01.svg",
+          "captionPt": "Miniatura 3D impressa e pintada #1 (substitua por miniature-01.webp)",
+          "captionEn": "Printed & painted 3D miniature #1 (replace with miniature-01.webp)"
+        },
+        {
+          "src": "assets/images/placeholders/miniature-02.svg",
+          "captionPt": "Render / Wireframe do modelo 3D #2 (substitua por miniature-02.webp)",
+          "captionEn": "3D model render / wireframe #2 (replace with miniature-02.webp)"
+        },
+        {
+          "src": "assets/images/placeholders/miniature-03.svg",
+          "captionPt": "Detalhe de pintura e acabamento #3 (substitua por miniature-03.webp)",
+          "captionEn": "Painting and finishing close-up #3 (replace with miniature-03.webp)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+
+# Heavy AI / 3D / build binaries
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.stl
+*.obj
+*.fbx
+*.blend1
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+*.mkv
+
+# Godot / .NET
+.godot/
+bin/
+obj/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp

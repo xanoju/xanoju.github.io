@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Placeholder ComfyUI Antes">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#0d121a"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <rect x="44" y="44" width="1192" height="632" rx="16" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="10 8"/>
+  <rect x="44" y="44" width="210" height="38" rx="8" fill="#1e293b"/>
+  <text x="149" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#38bdf8" text-anchor="middle">PLACEHOLDER · BEFORE</text>
+  <text x="640" y="330" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="700" fill="#e2e8f0" text-anchor="middle">SUBSTITUIR POR: comfyui-before.webp</text>
+  <text x="640" y="378" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#94a3b8" text-anchor="middle">Input / Base / Prompt antes do workflow ComfyUI</text>
+  <text x="640" y="424" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#64748b" text-anchor="middle">1280 × 720 (16:9) · assets/images/placeholders/comfyui-before.webp</text>
+</svg>
