@@ -75,7 +75,7 @@
       "ecosystemRole": "tool",
       "ecosystemOrder": 1,
       "repoUrl": "https://github.com/xanoju/threadbound-bone-rig-studio",
-      "cover": "assets/images/threadbound/rig-01-partes-manequim.webp",
+      "cover": "assets/images/threadbound/rig-01-bones-closeup.webp",
       "pt": {
         "badge": "FERRAMENTA 01 · RIG 2D",
         "title": "BoneRig Studio — Rig Híbrido 2D",
@@ -104,9 +104,14 @@
       },
       "images": [
         {
-          "src": "assets/images/threadbound/rig-01-partes-manequim.webp",
-          "captionPt": "Aba 1 (Partes & Recorte): bancada transparente com manequim guia, borracha e laço livre",
-          "captionEn": "Tab 1 (Parts & Cutout): transparent workbench with guide mannequin, eraser, and lasso"
+          "src": "assets/images/threadbound/rig-01-bones-closeup.webp",
+          "captionPt": "Esqueleto 2D completo sobre o personagem com articulação 'Mão dir.' selecionada",
+          "captionEn": "Full 2D bone rig overlay on the character with 'Mão dir.' joint selected"
+        },
+        {
+          "src": "assets/images/threadbound/rig-02-editor-skeleton.webp",
+          "captionPt": "Aba 2 (Esqueleto & Juntas): hierarquia de ossos, timeline e edição de pivôs ao vivo",
+          "captionEn": "Tab 2 (Skeleton & Joints): bone hierarchy, timeline, and live pivot editing"
         },
         {
           "src": "assets/images/threadbound/rig-02-malha-dobra.webp",
@@ -137,7 +142,7 @@
       "ecosystemRole": "tool",
       "ecosystemOrder": 2,
       "repoUrl": "https://github.com/xanoju/threadbound-skill-character-studio",
-      "cover": "assets/images/threadbound/skills-01-editor-moedas.webp",
+      "cover": "assets/images/threadbound/skills-02-eventos-moeda.webp",
       "pt": {
         "badge": "FERRAMENTA 02 · SKILLS & DADOS",
         "title": "Character & Skill Studio",
@@ -166,14 +171,14 @@
       },
       "images": [
         {
+          "src": "assets/images/threadbound/skills-02-eventos-moeda.webp",
+          "captionPt": "Skill e moeda abertas: frames, impacto, áudio e pontos de colisão sincronizados",
+          "captionEn": "Open skill & coin editor: frames, impact, audio cues, and synced collision markers"
+        },
+        {
           "src": "assets/images/threadbound/skills-01-editor-moedas.webp",
           "captionPt": "Construtor visual de skills e moedas com preview imediato de cada estado",
           "captionEn": "Visual skill & coin builder with instant preview of each coin state"
-        },
-        {
-          "src": "assets/images/threadbound/skills-02-eventos-moeda.webp",
-          "captionPt": "Modal de eventos por frame sincronizando impacto, áudio e VFX na moeda",
-          "captionEn": "Per-frame event modal synchronizing impact hits, audio, and VFX cues"
         },
         {
           "src": "assets/images/threadbound/skills-03-alinhamento-frames.webp",
@@ -189,7 +194,7 @@
       "ecosystemRole": "tool",
       "ecosystemOrder": 3,
       "repoUrl": "https://github.com/xanoju/threadbound-map-parallax-studio",
-      "cover": "assets/images/threadbound/maps-01-editor-clima-piso.webp",
+      "cover": "assets/images/threadbound/maps-01-parallax-demo.gif",
       "pt": {
         "badge": "FERRAMENTA 03 · MAPAS 2.5D",
         "title": "Map Parallax & Weather Studio",
@@ -218,9 +223,19 @@
       },
       "images": [
         {
+          "src": "assets/images/threadbound/maps-01-parallax-demo.gif",
+          "captionPt": "Demo animada real das 5 camadas parallax deslizando em profundidades diferentes",
+          "captionEn": "Live animated demo of all 5 parallax layers sliding at independent depths"
+        },
+        {
+          "src": "assets/images/threadbound/maps-02-dof-parallax-editor.webp",
+          "captionPt": "Editor Map 2.5D Studio com Pan Parallax, Névoa de Fundo e Desfoque DoF",
+          "captionEn": "Map 2.5D Studio editor with Parallax Pan, Background Fog, and DoF blur"
+        },
+        {
           "src": "assets/images/threadbound/maps-01-editor-clima-piso.webp",
-          "captionPt": "Editor Mapas Parallax com camadas à esquerda e clima/piso molhado à direita",
-          "captionEn": "Map Parallax editor with layer controls on the left and weather/wet floor settings on the right"
+          "captionPt": "Editor de camadas parallax e clima/piso molhado reflexivo",
+          "captionEn": "Parallax layers editor with weather and reflective wet floor controls"
         },
         {
           "src": "assets/images/threadbound/maps-02-selecao-arenas.webp",
@@ -246,7 +261,7 @@
       "ecosystemRole": "tool",
       "ecosystemOrder": 4,
       "repoUrl": "https://github.com/xanoju/threadbound-vfx-shader-studio",
-      "cover": "assets/images/threadbound/vfx-01-shaders-biblioteca.webp",
+      "cover": "assets/images/threadbound/vfx-01-procedural-loop.gif",
       "pt": {
         "badge": "FERRAMENTA 04 · VFX & SHADERS",
         "title": "VFX & Shader Studio",
@@ -275,14 +290,14 @@
       },
       "images": [
         {
-          "src": "assets/images/threadbound/vfx-01-shaders-biblioteca.webp",
-          "captionPt": "Biblioteca de 203 shaders com parâmetros editáveis ao vivo sobre o personagem",
-          "captionEn": "203-shader library with live editable parameters previewed over the character"
+          "src": "assets/images/threadbound/vfx-01-procedural-loop.gif",
+          "captionPt": "4 efeitos procedurais reais em loop (sem manequim): Stellar Portal, Shockwave, Singularity e Thunder Punch",
+          "captionEn": "4 real procedural VFX in loop (no mannequin): Stellar Portal, Shockwave, Singularity, and Thunder Punch"
         },
         {
-          "src": "assets/images/threadbound/vfx-02-melee-preview.webp",
-          "captionPt": "Preview procedural melee com controle de linha do tempo e contraste de fundo",
-          "captionEn": "Procedural melee preview with timeline scrubbing and background contrast toggle"
+          "src": "assets/images/threadbound/vfx-02-studio-plasma-clean.webp",
+          "captionPt": "Interface do VFX Studio com preview limpo (Manequim: Oculto) e paleta editável ao vivo",
+          "captionEn": "VFX Studio UI with clean preview (Mannequin: Hidden) and live editable palette"
         },
         {
           "src": "assets/images/threadbound/vfx-03-pinceladas-ink.webp",
@@ -441,48 +456,58 @@
       "category": "3d",
       "featured": true,
       "repoUrl": "https://github.com/xanoju",
-      "cover": "assets/images/placeholders/miniature-01.svg",
+      "cover": "assets/images/models3d/3d-01-robo-esqueleto-vs-robotest.webp",
       "pt": {
-        "badge": "3D · IMPRESSÃO & PINTURA",
-        "title": "Modelagem 3D & Miniaturas Pintadas",
-        "subtitle": "Escultura, preparação para impressão 3D (resina/FDM), pós-processamento e pintura",
-        "description": "Galeria reservada aos meus modelos 3D, peças mecânicas/personagens e miniaturas impressas e pintadas à mão. Estrutura pronta para exibir fotos finais, renders de malha/wireframe e detalhes de acabamento em alta nitidez.",
+        "badge": "3D · CAD & MODELAGEM",
+        "title": "Modelagem 3D, Robô Esqueleto & Mecha Torso CAD",
+        "subtitle": "Endoesqueleto articulado, armadura Robotest 3D, vistas ortogonais e schema técnico watertight (Sculta)",
+        "description": "Galeria reunindo meus projetos de modelagem 3D e engenharia mecânica: comparação entre o Robô Esqueleto (chassi/articulações internas) e o modelo Robotest blindado, além do Mecha Torso com render 4 vistas (F/R/T/ISO) e schema técnico cotado em milímetros (malha watertight).",
         "highlights": [
-          "Preparação de malha manifold, fatiamento, suportes e tolerâncias para impressão 3D",
-          "Acabamento manual: primer, pintura acrílica, sombreamento e verniz protetor",
-          "Integração com ferramentas generativas e fluxos Blender/CAD",
-          "Substitua os 3 placeholders pelas suas fotos reais em alta resolução"
+          "Robô Esqueleto mecânico detalhado com pistões, engrenagens e articulações estruturais",
+          "Modelo 3D Robotest completo com blindagem modular construída sobre o esqueleto",
+          "Mecha Torso 4-View (Frente, Direita, Topo e Isométrica) em estilo industrial",
+          "Schema técnico CAD (Sculta v0.6.0): 39,40 × 31,03 × 49,79 mm · malha manifold watertight"
         ],
-        "tags": ["Blender", "3D Printing", "Resina / FDM", "Pintura", "Sculpting"]
+        "tags": ["Sculta CAD", "Blender", "Mecha 3D", "3D Printing", "Watertight"]
       },
       "en": {
-        "badge": "3D · PRINTING & PAINTING",
-        "title": "3D Modeling & Painted Miniatures",
-        "subtitle": "Sculpting, resin/FDM print preparation, post-processing, and miniature painting",
-        "description": "Dedicated gallery for my 3D models, mechanical/character sculpts, and hand-painted printed miniatures. Structured to showcase final studio photos, wireframe renders, and close-up painting details.",
+        "badge": "3D · CAD & MODELING",
+        "title": "3D Modeling, Robot Skeleton & Mecha Torso CAD",
+        "subtitle": "Articulated endoskeleton, Robotest 3D armor, 4-view orthographic render, and watertight CAD blueprint",
+        "description": "Gallery showcasing my 3D modeling and mechanical engineering work: side-by-side Robot Skeleton (internal chassis/joints) vs. armored Robotest model, plus the Mecha Torso 4-view render (F/R/T/ISO) and dimensioned technical CAD blueprint (Sculta v0.6.0, watertight mesh).",
         "highlights": [
-          "Manifold mesh prep, slicing, support strategy, and print tolerance tuning",
-          "Manual finishing: priming, acrylic layering, washes, highlights, and clear coats",
-          "Seamless bridge with generative concept art and Blender/CAD pipelines",
-          "Replace the 3 placeholders with your high-resolution photographs"
+          "Detailed mechanical Robot Skeleton with pistons, gears, and articulated joints",
+          "Full Robotest 3D armored model built cleanly over the internal frame",
+          "Mecha Torso 4-View render (Front, Right, Top, and Isometric)",
+          "Dimensioned CAD blueprint (Sculta v0.6.0): 39.40 × 31.03 × 49.79 mm · watertight mesh"
         ],
-        "tags": ["Blender", "3D Printing", "Resin / FDM", "Painting", "Sculpting"]
+        "tags": ["Sculta CAD", "Blender", "Mecha 3D", "3D Printing", "Watertight"]
       },
       "images": [
         {
-          "src": "assets/images/placeholders/miniature-01.svg",
-          "captionPt": "Miniatura 3D impressa e pintada #1 (substitua por miniature-01.webp)",
-          "captionEn": "Printed & painted 3D miniature #1 (replace with miniature-01.webp)"
+          "src": "assets/images/models3d/3d-01-robo-esqueleto-vs-robotest.webp",
+          "captionPt": "Comparativo: Robô Esqueleto (estrutura interna) vs. Modelo 3D Robotest (blindagem completa)",
+          "captionEn": "Comparison: Robot Skeleton (internal frame) vs. Robotest 3D (full armor)"
         },
         {
-          "src": "assets/images/placeholders/miniature-02.svg",
-          "captionPt": "Render / Wireframe do modelo 3D #2 (substitua por miniature-02.webp)",
-          "captionEn": "3D model render / wireframe #2 (replace with miniature-02.webp)"
+          "src": "assets/images/models3d/3d-02-robo-esqueleto.webp",
+          "captionPt": "Robô Esqueleto — estudo de estrutura mecânica, articulações e atuadores",
+          "captionEn": "Robot Skeleton — mechanical chassis, joints, and actuator study"
         },
         {
-          "src": "assets/images/placeholders/miniature-03.svg",
-          "captionPt": "Detalhe de pintura e acabamento #3 (substitua por miniature-03.webp)",
-          "captionEn": "Painting and finishing close-up #3 (replace with miniature-03.webp)"
+          "src": "assets/images/models3d/3d-03-robotest-modelo.webp",
+          "captionPt": "Robotest 3D — blindagem externa modular aplicada sobre o esqueleto",
+          "captionEn": "Robotest 3D — modular outer armor fitted over the internal skeleton"
+        },
+        {
+          "src": "assets/images/models3d/3d-04-mecha-torso-4view.webp",
+          "captionPt": "Mecha Torso — render 4 vistas (Frente, Direita, Topo e Isométrica 3/4)",
+          "captionEn": "Mecha Torso — 4-view render (Front, Right, Top, and Isometric 3/4)"
+        },
+        {
+          "src": "assets/images/models3d/3d-05-mecha-torso-schema.webp",
+          "captionPt": "Mecha Torso — schema técnico CAD (Sculta v0.6.0): cotas em mm e malha watertight",
+          "captionEn": "Mecha Torso — technical CAD blueprint (Sculta v0.6.0): mm dimensions & watertight mesh"
         }
       ]
     }
