@@ -362,7 +362,7 @@
       "id": "comfyui-workflows",
       "category": "ia",
       "featured": true,
-      "repoUrl": "https://github.com/xanoju",
+      "repoUrl": "https://github.com/xanoju/comfyui-game-ai-workflows",
       "cover": "assets/images/ai/comfyui-workflow.webp",
       "pt": {
         "badge": "IA GENERATIVA · WORKFLOWS",
@@ -442,7 +442,7 @@
       "id": "3d-modeling-miniatures",
       "category": "3d",
       "featured": true,
-      "repoUrl": "https://github.com/xanoju",
+      "repoUrl": "https://github.com/xanoju/mecha-3d-cad-showcase",
       "cover": "assets/images/models3d/3d-01-robo-esqueleto-vs-robotest.webp",
       "pt": {
         "badge": "3D · CAD & MODELAGEM",

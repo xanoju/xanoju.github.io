@@ -24,11 +24,12 @@ Each tool below is showcased as its own focused repository and converges inside 
 
 ---
 
-## Generative AI & 3D Focus
+## Generative AI & 3D Showcases
 
-- **ComfyUI Production Pipelines:** Controlled generation, turnaround consistency, SAM 3.1 segmentation, inpainting, and upscaling tuned for local 16 GB VRAM workflows.
-- **Local LLM Automation (`llama.cpp` / PowerShell):** Launch profiles with mandatory VRAM pre-checks and offline privacy.
-- **3D Modeling & Printed Miniatures:** Sculpting, manifold prep for resin/FDM printing, manual finishing, and acrylic painting.
+| Channel | Focus | Highlights |
+| :--- | :--- | :--- |
+| **[ComfyUI Game AI Workflows](https://github.com/xanoju/comfyui-game-ai-workflows)** | Local Generative AI | LoRA stack manager, local `Qwen3VL` prompt expansion, SAM 3.1 cutouts & `llama.cpp` tuning |
+| **[Mecha 3D & CAD Showcase](https://github.com/xanoju/mecha-3d-cad-showcase)** | 3D Modeling & CAD | Robot Skeleton vs. Robotest 3D armor, Mecha Torso 4-view & watertight `Sculta v0.6.0` blueprints |
 
 ## Core Stack
 
