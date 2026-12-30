@@ -363,51 +363,38 @@
       "category": "ia",
       "featured": true,
       "repoUrl": "https://github.com/xanoju",
-      "cover": "assets/images/placeholders/comfyui-after.svg",
-      "compare": {
-        "before": "assets/images/placeholders/comfyui-before.svg",
-        "after": "assets/images/placeholders/comfyui-after.svg",
-        "labelBeforePt": "ANTES · Input Base",
-        "labelAfterPt": "DEPOIS · ComfyUI",
-        "labelBeforeEn": "BEFORE · Base Input",
-        "labelAfterEn": "AFTER · ComfyUI"
-      },
+      "cover": "assets/images/ai/comfyui-workflow.webp",
       "pt": {
         "badge": "IA GENERATIVA · WORKFLOWS",
         "title": "Pipelines de Produção em ComfyUI",
-        "subtitle": "Geração controlada, segmentação SAM 3.1, inpainting, upscale e consistência de estilo",
-        "description": "Espaço dedicado aos meus workflows reprodutíveis em ComfyUI voltados a arte conceitual, turnarounds consistentes, recorte automático de partes de personagem e refinamento de texturas para 2D e 3D. Clique em 'Comparar Antes/Depois' para testar o slider interativo.",
+        "subtitle": "Geração controlada com stack de LoRAs, expansão de prompt via Qwen3VL local e sprites consistentes",
+        "description": "Workflow real em ComfyUI desenvolvido para produção de sprites e arte conceitual consistente do Threadbound: combina múltiplos LoRAs de estilo com toggle de trigger words, expansão automática de prompts curtos via Qwen3VL local e geração de personagens prontos para recorte e animação 2D.",
         "highlights": [
-          "Estrutura pronta para comparar visualmente input/sketch vs. render final",
-          "Automação de recorte e preparação de assets com SAM 3.1 e máscaras limpas",
-          "Controle de VRAM para execução local eficiente em RTX 5070 Ti (16 GB)",
-          "Substitua os placeholders em assets/images/placeholders/ pelas suas capturas"
+          "Stack de LoRAs com gerenciador visual de pesos e trigger words ativáveis por botão",
+          "Expansão automática de prompts curtos via modelo de linguagem local (Qwen3VL)",
+          "Consistência visual entre referências e gerações prontas para sprite sheets 2D",
+          "Execução local otimizada para 16 GB de VRAM (RTX 5070 Ti) com tempos de ~11–13s"
         ],
-        "tags": ["ComfyUI", "Stable Diffusion", "SAM 3.1", "ControlNet", "Inpainting"]
+        "tags": ["ComfyUI", "LoRA Stack", "Qwen3VL", "SAM 3.1", "Local AI"]
       },
       "en": {
         "badge": "GENERATIVE AI · WORKFLOWS",
         "title": "ComfyUI Production Pipelines",
-        "subtitle": "Controlled generation, SAM 3.1 segmentation, inpainting, upscaling, and style consistency",
-        "description": "Showcase space for reproducible ComfyUI workflows targeting concept art, consistent character turnarounds, automated part segmentation, and texture refinement for 2D and 3D production. Click 'Compare Before/After' to test the interactive slider.",
+        "subtitle": "Controlled generation with LoRA stacking, local Qwen3VL prompt expansion, and consistent sprites",
+        "description": "Real ComfyUI graph built for consistent sprite and concept art production on Threadbound: combines style LoRA stacks with toggleable trigger words, automated short-prompt expansion via local Qwen3VL, and clean outputs ready for 2D cutout and rigging.",
         "highlights": [
-          "Built-in interactive Before/After slider comparing base input against final output",
-          "Automated masking and sprite-part preparation powered by SAM 3.1",
-          "VRAM-conscious local graphs tuned for RTX 5070 Ti (16 GB)",
-          "Replace placeholders inside assets/images/placeholders/ with your real renders"
+          "LoRA stack with live weight control and toggleable trigger words",
+          "Automated short-prompt expansion powered by a local LLM (Qwen3VL)",
+          "Consistent character styling ready for 2D sprite sheet pipelines",
+          "Local 16 GB VRAM execution (RTX 5070 Ti) averaging ~11–13s per run"
         ],
-        "tags": ["ComfyUI", "Stable Diffusion", "SAM 3.1", "ControlNet", "Inpainting"]
+        "tags": ["ComfyUI", "LoRA Stack", "Qwen3VL", "SAM 3.1", "Local AI"]
       },
       "images": [
         {
-          "src": "assets/images/placeholders/comfyui-after.svg",
-          "captionPt": "Resultado final ComfyUI (substitua por comfyui-after.webp)",
-          "captionEn": "Final ComfyUI output (replace with comfyui-after.webp)"
-        },
-        {
-          "src": "assets/images/placeholders/comfyui-before.svg",
-          "captionPt": "Input / Base antes do workflow (substitua por comfyui-before.webp)",
-          "captionEn": "Base input before workflow (replace with comfyui-before.webp)"
+          "src": "assets/images/ai/comfyui-workflow.webp",
+          "captionPt": "Grafo real em ComfyUI: stack de LoRAs + expansão de prompt via Qwen3VL local + geração consistente de sprite 2D",
+          "captionEn": "Real ComfyUI graph: LoRA stack + local Qwen3VL prompt expansion + consistent 2D sprite output"
         }
       ]
     },
